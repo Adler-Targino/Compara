@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Compara.App/Compara.App.csproj" />
+  </Folder>
+</Solution>
